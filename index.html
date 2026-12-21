@@ -6,8 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090611">
   <title>Digital Suraksha AI</title>
-  <link rel="stylesheet" href="./style.css?v=2">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <header>
@@ -17,39 +18,66 @@
 
   <main>
 
+    <!-- HOME SECTION -->
     <section class="hero">
       <div class="shield">🛡️</div>
+
       <p class="tag">YOUR SMART CYBER SECURITY COMPANION</p>
-      <h1>Stay Safe.<br><span>Stay Secure.</span></h1>
+
+      <h1>
+        Stay Safe.<br>
+        <span>Stay Secure.</span>
+      </h1>
+
       <p id="intro">आपकी डिजिटल सुरक्षा, अब AI के साथ।</p>
-      <button class="start" onclick="document.getElementById('tools').scrollIntoView({behavior:'smooth'})">
+
+      <button class="start"
+        onclick="document.getElementById('tools').scrollIntoView({behavior:'smooth'})">
         Explore Security Tools ↓
       </button>
     </section>
 
+
+    <!-- SECURITY TOOLS -->
     <section id="tools">
+
       <h2>Security Tools</h2>
       <p>आपकी सुरक्षा के लिए स्मार्ट टूल्स</p>
 
       <div class="grid">
 
-        <div class="tool" onclick="document.getElementById('fake-news').scrollIntoView({behavior:'smooth'})">
+        <!-- FAKE NEWS DETECTOR CARD -->
+        <div class="tool"
+          onclick="document.getElementById('fake-news').scrollIntoView({behavior:'smooth'})"
+          style="cursor:pointer;">
+
           <div>📰</div>
           <h3>Fake News Detector</h3>
           <p>फर्जी खबरों की पहचान करें।</p>
+
+          <p style="color:#bd69ff; margin-top:12px;">
+            Click to Detect →
+          </p>
         </div>
+
+
+        <!-- LINK SAFETY -->
         <div class="tool">
           <div>🔗</div>
           <h3>Link Safety Checker</h3>
           <p>संदिग्ध लिंक की जाँच करें।</p>
         </div>
 
+
+        <!-- QR CHECKER -->
         <div class="tool">
           <div>📷</div>
           <h3>QR Code Checker</h3>
           <p>QR कोड में मौजूद लिंक जाँचें।</p>
         </div>
 
+
+        <!-- SCAM DETECTOR -->
         <div class="tool">
           <div>💬</div>
           <h3>Scam Message Detector</h3>
@@ -59,26 +87,34 @@
       </div>
     </section>
 
-    <!-- FAKE NEWS DETECTOR -->
 
+    <!-- AI FAKE NEWS DETECTOR -->
     <section id="fake-news">
+
       <h2>📰 AI Fake News Detector</h2>
+
       <p>खबर की जाँच करें (Check Your News)</p>
 
       <div class="news-box">
 
-        <label for="newsLanguage">Select Language / भाषा चुनें</label>
+        <label for="newsLanguage">
+          Select Language / भाषा चुनें
+        </label>
 
         <select id="newsLanguage">
           <option value="en">English</option>
           <option value="hi">Hindi</option>
         </select>
 
+        <label for="newsInput">
+          Enter News / खबर लिखें
+        </label>
+
         <textarea
           id="newsInput"
           placeholder="यहाँ खबर लिखें या पेस्ट करें..."
-          rows="7"
-        ></textarea>
+          rows="7">
+        </textarea>
 
         <button class="start" id="checkNews">
           🔍 Check News
@@ -86,14 +122,23 @@
 
         <div id="newsResult" aria-live="polite"></div>
 
+        <p style="margin-top:15px; font-size:12px; color:#aaa0b9;">
+          Note: AI prediction may not always be correct.
+          Please verify important news from trusted sources.
+        </p>
+
       </div>
+
     </section>
 
   </main>
 
+
+  <!-- FOOTER -->
   <footer>
     © 2026 Digital Suraksha AI | Stay Alert, Stay Safe
   </footer>
+
 
   <script src="script.js"></script>
 
