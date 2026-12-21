@@ -9,12 +9,14 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header>
     <div class="logo">🛡️ Digital Suraksha <span>AI</span></div>
     <button id="languageBtn">हिंदी / English</button>
   </header>
 
   <main>
+
     <section class="hero">
       <div class="shield">🛡️</div>
       <p class="tag">YOUR SMART CYBER SECURITY COMPANION</p>
@@ -28,32 +30,73 @@
     <section id="tools">
       <h2>Security Tools</h2>
       <p>आपकी सुरक्षा के लिए स्मार्ट टूल्स</p>
+
       <div class="grid">
-        <div class="tool">
+
+        <div class="tool" onclick="document.getElementById('fake-news').scrollIntoView({behavior:'smooth'})">
           <div>📰</div>
           <h3>Fake News Detector</h3>
           <p>फर्जी खबरों की पहचान करें।</p>
         </div>
+
         <div class="tool">
           <div>🔗</div>
           <h3>Link Safety Checker</h3>
           <p>संदिग्ध लिंक की जाँच करें।</p>
         </div>
+
         <div class="tool">
           <div>📷</div>
           <h3>QR Code Checker</h3>
           <p>QR कोड में मौजूद लिंक जाँचें।</p>
         </div>
+
         <div class="tool">
           <div>💬</div>
           <h3>Scam Message Detector</h3>
           <p>धोखाधड़ी वाले मैसेज पहचानें।</p>
         </div>
+
       </div>
     </section>
+
+    <!-- FAKE NEWS DETECTOR -->
+
+    <section id="fake-news">
+      <h2>📰 AI Fake News Detector</h2>
+      <p>खबर की जाँच करें (Check Your News)</p>
+
+      <div class="news-box">
+
+        <label for="newsLanguage">Select Language / भाषा चुनें</label>
+
+        <select id="newsLanguage">
+          <option value="en">English</option>
+          <option value="hi">Hindi</option>
+        </select>
+
+        <textarea
+          id="newsInput"
+          placeholder="यहाँ खबर लिखें या पेस्ट करें..."
+          rows="7"
+        ></textarea>
+
+        <button class="start" id="checkNews">
+          🔍 Check News
+        </button>
+
+        <div id="newsResult" aria-live="polite"></div>
+
+      </div>
+    </section>
+
   </main>
 
-  <footer>© 2026 Digital Suraksha AI | Stay Alert, Stay Safe</footer>
+  <footer>
+    © 2026 Digital Suraksha AI | Stay Alert, Stay Safe
+  </footer>
+
   <script src="script.js"></script>
+
 </body>
 </html>
