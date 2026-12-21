@@ -1,0 +1,160 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090611;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  border-bottom: 1px solid #292039;
+  background: #100a1c;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #bd69ff;
+}
+
+header button {
+  background: #211432;
+  color: white;
+  border: 1px solid #9b4de0;
+  padding: 10px 14px;
+  border-radius: 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.shield {
+  font-size: 65px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 20px #a855f7);
+}
+
+.tag {
+  color: #c18aff;
+  letter-spacing: 2px;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(42px, 8vw, 75px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: #bd69ff;
+  text-shadow: 0 0 25px #7e22ce;
+}
+
+.hero p:not(.tag) {
+  color: #c9bfd7;
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+.start {
+  padding: 15px 25px;
+  background: linear-gradient(120deg, #7e22ce, #c026d3);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 0 20px #7e22ce66;
+}
+
+#tools {
+  padding: 40px 7% 70px;
+  text-align: center;
+}
+
+#tools h2 {
+  font-size: 32px;
+  color: #d8a5ff;
+  margin-bottom: 12px;
+}
+
+#tools > p {
+  color: #aaa0b9;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.tool {
+  background: linear-gradient(145deg, #1b1129, #100a1c);
+  border: 1px solid #63318b;
+  border-radius: 18px;
+  padding: 28px 18px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.tool:hover {
+  transform: translateY(-5px);
+  border-color: #d08aff;
+  box-shadow: 0 0 20px #8b35c855;
+}
+
+.tool div {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.tool h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #e5c5ff;
+}
+
+.tool p {
+  color: #aaa0b9;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  color: #aaa0b9;
+  border-top: 1px solid #292039;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 16px;
+  }
+  .logo {
+    font-size: 15px;
+  }
+  .hero {
+    padding: 55px 15px;
+  }
+}
